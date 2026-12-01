@@ -1,0 +1,50 @@
+{
+  "_readme": "Section 1 and 2 mirror gates that exist in the repository (verified against docs/guide/metrics-and-privacy.md and the defaults in ocr_eval_mlflow/scripts/mlflow/aggregate_condition.py). Section 3 is ILLUSTRATIVE: business thresholds are owner decisions and the repository has none. Section 4 holds demo settings.",
+  "candidate_gates": {
+    "source": "VERIFIED. Candidate-fix gates, applied against the WORST baseline run (docs/guide/metrics-and-privacy.md, BU Bugfix agent phase 2).",
+    "max_high_coverage_drop": 0.02,
+    "min_overall_delta": -0.002,
+    "accuracy_not_lower": true,
+    "high_precision_not_lower": true,
+    "escaped_high_wrong_not_higher": true,
+    "blank_false_positives_not_higher": true,
+    "regressions_within_baseline_noise": true,
+    "staged_repeats": "1 baseline + 1 candidate first, then 3 + 3",
+    "not_modelled_in_this_demo": [
+      "target recall not lost",
+      "p95 latency at most +25 percent",
+      "retries at most 5 percent",
+      "no failed documents"
+    ]
+  },
+  "condition_gates": {
+    "source": "VERIFIED defaults of the condition-summary tool (each is overridable there). The repository does not record why these numbers were chosen.",
+    "required_repeats": 3,
+    "min_mean_canonical_accuracy": 0.90,
+    "min_canonical_accuracy": 0.87,
+    "max_canonical_range": 0.03,
+    "min_high_precision": 0.96,
+    "max_escaped_high_wrong": 0.04,
+    "min_low_error_recall": 0.20,
+    "max_missing_validator_output": 0,
+    "min_confidence_coverage": 1.0,
+    "not_modelled_in_this_demo": [
+      "max_latency_mean_s",
+      "max_retry_total_mean",
+      "all_repeats_finished"
+    ]
+  },
+  "business_thresholds_ILLUSTRATIVE": {
+    "source": "ILLUSTRATIVE ONLY. Business thresholds are an owner decision; the repository sets none. These values exist to show how a per-field limit catches what a form-wide limit hides.",
+    "max_low_rate_form_wide": 0.20,
+    "max_escaped_high_wrong_form_wide": 0.04,
+    "max_low_rate_per_field": 0.30,
+    "min_rows_for_per_field_check": 30
+  },
+  "demo_settings": {
+    "source": "Demo choices, not repository facts.",
+    "fuzzy_threshold": 85,
+    "tiny_n_threshold": 30,
+    "min_repeats": 3
+  }
+}

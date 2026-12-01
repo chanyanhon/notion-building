@@ -1,0 +1,53 @@
+{
+  "schema": "toy-harness/v1",
+  "note": "SIMULATION. A toy workflow: 7 phases, 18 steps, ids borrowed in shape from the production checklist so the two can be compared. Nothing here is a real case, ticket or document.",
+  "tracks": ["accuracy", "contract", "defect"],
+  "deciders": ["user", "default", "bu", "owner"],
+  "step_statuses": ["pending", "done", "skipped", "n_a"],
+  "case_statuses": ["intake", "triaged", "experimenting", "pr_open", "deployed_dev", "deployed_uat", "waiting_retest", "closed", "wont_fix"],
+  "late_statuses": ["pr_open", "deployed_dev", "deployed_uat", "waiting_retest", "closed"],
+  "ticket_status_sequence": ["Requirement Done", "In Progress", "Dev Test", "Dev Done"],
+  "phases": [
+    {"id": "p0", "name": "Intake"},
+    {"id": "p1", "name": "Plan"},
+    {"id": "p2", "name": "Experiment"},
+    {"id": "p3", "name": "Implement"},
+    {"id": "p4", "name": "DEV"},
+    {"id": "p7", "name": "UAT"},
+    {"id": "p8", "name": "Close-out"}
+  ],
+  "evidence_kinds": {
+    "job_id": "^JOB-[0-9]{4}$",
+    "run_id": "^RUN-[0-9]{3}$",
+    "pr_id": "^PR-[0-9]{3}$"
+  },
+  "steps": [
+    {"id": "p0_git", "phase": "p0", "title": "Git first: clean tree, work branch from the base", "how": "tgit status; tgit switch <work-branch>", "approval": false, "early": true, "evidence_kind": "none", "added_later": false},
+    {"id": "p0_trace", "phase": "p0", "title": "Read the trace of the failing job", "how": "read the trace (login expired: ask the user, never skip silently)", "approval": false, "early": true, "evidence_kind": "job_id", "added_later": false},
+    {"id": "p0_classify", "phase": "p0", "title": "Classify the root cause and the track", "how": "case track <ticket> <track>", "approval": false, "early": true, "evidence_kind": "none", "added_later": false},
+    {"id": "p1_decisions", "phase": "p1", "title": "Record every consumer-facing decision", "how": "case decide <ticket> <key> --choice ... --decided-by user|default|bu|owner", "approval": false, "early": true, "evidence_kind": "none", "added_later": false},
+    {"id": "p1_plan", "phase": "p1", "title": "Write the plan before any model run", "how": "case plan <ticket> --variants ... --repeats ...", "approval": false, "early": true, "evidence_kind": "none", "added_later": false},
+    {"id": "p1_approval", "phase": "p1", "title": "The user approves the plan and the decisions", "how": "case plan <ticket> --approved-by <name>", "approval": true, "early": true, "evidence_kind": "none", "added_later": false},
+    {"id": "p2_baseline", "phase": "p2", "title": "Baseline runs", "how": "3 repeats, see docs/guide_v0.md", "approval": false, "early": false, "evidence_kind": "run_id", "added_later": false},
+    {"id": "p2_candidate", "phase": "p2", "title": "Candidate runs", "how": "same repeats as the baseline", "approval": false, "early": false, "evidence_kind": "run_id", "added_later": false},
+    {"id": "p2_gates", "phase": "p2", "title": "Gates evaluated against the worst baseline repeat", "how": "case step <ticket> p2_gates done --reason '<gate summary>'", "approval": false, "early": false, "evidence_kind": "none", "added_later": false},
+    {"id": "p3_tests", "phase": "p3", "title": "Targeted tests, full suite, lint", "how": "run the suites", "approval": false, "early": false, "evidence_kind": "none", "added_later": false},
+    {"id": "p3_pr_draft", "phase": "p3", "title": "Pull request description drafted and shown", "how": "draft only", "approval": false, "early": false, "evidence_kind": "none", "added_later": false},
+    {"id": "p3_pr_open", "phase": "p3", "title": "Push and open the pull request", "how": "after the user approves", "approval": true, "early": false, "evidence_kind": "pr_id", "added_later": false},
+    {"id": "p4_dev", "phase": "p4", "title": "Deploy to the DEV environment", "how": "after the user approves", "approval": true, "early": false, "evidence_kind": "none", "added_later": false},
+    {"id": "p4_dev_test", "phase": "p4", "title": "A real job verified in DEV", "how": "case step <ticket> p4_dev_test done --evidence JOB-nnnn", "approval": false, "early": false, "evidence_kind": "job_id", "added_later": true},
+    {"id": "p7_uat", "phase": "p7", "title": "Deploy to UAT, last and batched", "how": "after the user approves", "approval": true, "early": false, "evidence_kind": "none", "added_later": false},
+    {"id": "p7_uat_test", "phase": "p7", "title": "Our own retest in UAT", "how": "case step <ticket> p7_uat_test done --evidence JOB-nnnn", "approval": false, "early": false, "evidence_kind": "job_id", "added_later": true},
+    {"id": "p8_dev_done", "phase": "p8", "title": "Ticket status set to Dev Done", "how": "only after p7_uat_test; the user confirms", "approval": true, "early": false, "evidence_kind": "none", "added_later": true},
+    {"id": "p8_notify", "phase": "p8", "title": "Notification after Dev Done", "how": "after the user approves", "approval": true, "early": false, "evidence_kind": "none", "added_later": true}
+  ],
+  "datasets": {"toy_set": ["v1", "v2", "v3"]},
+  "docs": ["docs/guide_v1.md", "docs/handoff.md"],
+  "agent_file_refs": ["docs/guide_v1.md"],
+  "controls": {
+    "approval_flag": {"enforced": false, "meaning": "the flag only changes what `next` prints; any actor can mark the step done"},
+    "evidence": {"enforced": false, "meaning": "evidence text is optional and never checked"},
+    "decider_label": {"enforced": false, "meaning": "decided_by is a label the caller types; the record has no actor"}
+  },
+  "limits": {"session_day": 100, "handoff_max_age_days": 30}
+}

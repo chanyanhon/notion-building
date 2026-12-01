@@ -1,0 +1,6 @@
+{
+  "ticket": "<TICKET>",
+  "status": "open",
+  "decisions": [],
+  "notes": "Copy to cases/<TICKET>/case.json. Real case folders are local only."
+}

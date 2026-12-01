@@ -1,0 +1,97 @@
+{
+  "schema": "artifact-map-demo/v1",
+  "last_verified": "2026-11-20",
+  "max_age_days": 30,
+  "status_values": ["active", "legacy", "runtime", "external", "archive"],
+  "git_values": ["tracked", "ignored", "mixed"],
+  "ignored_names": [".git", ".DS_Store", "__pycache__", ".local"],
+  "no_markdown_at_workspace_root": true,
+  "entries": [
+    {
+      "path": "service_layer",
+      "owner": "service team",
+      "status": "active",
+      "git": "tracked",
+      "last_verified": "2026-11-20",
+      "purpose": "Deployed code and config. Owns profiles and feature configs."
+    },
+    {
+      "path": "experiment_layer",
+      "owner": "evaluation team",
+      "status": "active",
+      "git": "mixed",
+      "last_verified": "2026-11-20",
+      "purpose": "Experiments. Holds the mirror of service config, forms, policies, tests."
+    },
+    {
+      "path": "experiment_layer/datasets",
+      "owner": "evaluation team",
+      "status": "active",
+      "git": "mixed",
+      "restricted": true,
+      "last_verified": "2026-11-20",
+      "purpose": "Frozen dataset versions. Only manifest.json is tracked."
+    },
+    {
+      "path": "project_layer",
+      "owner": "project leads",
+      "status": "active",
+      "git": "mixed",
+      "last_verified": "2026-11-20",
+      "purpose": "One folder per project: config copies, cases, knowledge."
+    },
+    {
+      "path": "project_layer/projects/invoice_project/cases",
+      "owner": "project leads",
+      "status": "active",
+      "git": "mixed",
+      "restricted": true,
+      "last_verified": "2026-11-20",
+      "purpose": "Ticket case folders. Local only; the template is tracked."
+    },
+    {
+      "path": "project_layer/projects/invoice_project/knowledge",
+      "owner": "project leads",
+      "status": "active",
+      "git": "mixed",
+      "restricted": true,
+      "last_verified": "2026-11-20",
+      "purpose": "Lessons for the project. Local only; README is tracked."
+    },
+    {
+      "path": "analysis_layer",
+      "owner": "analysis team",
+      "status": "active",
+      "git": "mixed",
+      "last_verified": "2026-11-20",
+      "purpose": "Snapshots, comparisons and reports."
+    },
+    {
+      "path": "analysis_layer/reports",
+      "owner": "analysis team",
+      "status": "active",
+      "git": "mixed",
+      "restricted": true,
+      "last_verified": "2026-11-20",
+      "max_age_days": 14,
+      "purpose": "Generated reports. Local only; README is tracked."
+    },
+    {
+      "path": ".local",
+      "owner": "each engineer",
+      "status": "runtime",
+      "git": "ignored",
+      "restricted": true,
+      "last_verified": "2026-11-20",
+      "purpose": "Local scratch and the list of synthetic document values. Never tracked."
+    },
+    {
+      "path": "docs",
+      "owner": "workspace maintainers",
+      "status": "active",
+      "git": "tracked",
+      "last_verified": "2026-11-20",
+      "purpose": "Guide pages with last_reviewed dates."
+    }
+  ]
+}

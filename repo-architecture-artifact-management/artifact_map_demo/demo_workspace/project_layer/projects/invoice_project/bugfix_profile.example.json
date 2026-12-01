@@ -1,0 +1,6 @@
+{
+  "service_repo": "service_layer",
+  "base_branch": "develop",
+  "cloud_account_alias": "<set in your local bugfix_profile.json>",
+  "region": "<set in your local bugfix_profile.json>"
+}

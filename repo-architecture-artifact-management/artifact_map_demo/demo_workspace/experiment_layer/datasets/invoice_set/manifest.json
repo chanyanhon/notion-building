@@ -1,0 +1,8 @@
+{
+  "dataset": "invoice_set",
+  "version": "v1.0",
+  "documents": 3,
+  "frozen": true,
+  "ground_truth_sha256": "0b5e7a1c9d2f4a68b3c01e57d9a24f6c8e13b7a50d4c92f1e6a8b30c5d7f9e21",
+  "note": "Inputs and ground truth stay local and ignored. Only this manifest is tracked."
+}

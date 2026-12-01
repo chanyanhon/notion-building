@@ -1,0 +1,24 @@
+{
+  "notice": "ILLUSTRATIVE AND FICTIONAL. None of these numbers is a repository fact, a target or a recommendation. They exist only to make the arithmetic runnable. The real values (minutes per cell, cost of a wrong value, volumes, reviewer capacity) must come from the business owner. Costs are in invented 'cost units'.",
+  "parameters": {
+    "weeks_per_period": {"value": 4, "status": "ILLUSTRATIVE, fictional"},
+    "documents_per_week": {"value": 500, "status": "ILLUSTRATIVE, fictional"},
+    "fields_per_document": {"value": 50, "status": "ILLUSTRATIVE, fictional"},
+    "minutes_per_reviewed_cell": {"value": 1.0, "status": "ILLUSTRATIVE, fictional"},
+    "cost_per_reviewer_hour": {"value": 30.0, "status": "ILLUSTRATIVE, fictional (cost units)"},
+    "cost_per_wrong_value": {"value": 10.0, "status": "ILLUSTRATIVE, fictional (cost units)"},
+    "share_of_wrong_fixed_by_reviewer": {"value": 1.0, "status": "ILLUSTRATIVE, fictional (real reviewers fix less than all)"},
+    "productive_hours_per_reviewer": {"value": 140.0, "status": "ILLUSTRATIVE, fictional (per period)"},
+    "reviewers_available": {"value": 1, "status": "ILLUSTRATIVE, fictional"}
+  },
+  "sensitivity": {
+    "minutes_per_reviewed_cell": [0.5, 1, 2, 2.5, 4],
+    "cost_per_wrong_value": [2, 4, 10, 25]
+  },
+  "worked_example": {
+    "label": "ILLUSTRATIVE rates for a lenient comparator (A), a strict comparator (B) and an improved validator (C). Invented to match the shape of page 5; not measured.",
+    "A": {"name": "lenient comparator", "low_rate": 0.08, "escaped_high_wrong_rate": 0.020},
+    "B": {"name": "strict comparator", "low_rate": 0.12, "escaped_high_wrong_rate": 0.015},
+    "C": {"name": "improved validator", "low_rate": 0.04, "escaped_high_wrong_rate": 0.019}
+  }
+}

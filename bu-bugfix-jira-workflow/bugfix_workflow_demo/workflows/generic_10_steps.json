@@ -1,0 +1,84 @@
+{
+  "name": "Generic bugfix workflow (10 steps)",
+  "description": "SIMULATION: a small starting point with no real names. Edit the steps, statuses and rules to match your team. The default workflow.json in the repo root has 30 steps in 9 phases and mirrors a real checklist.",
+  "statuses": ["intake", "triaged", "in_progress", "in_review", "deployed", "closed", "wont_fix"],
+  "root_causes": ["unknown", "config", "code", "data", "infra", "not_reproducible"],
+  "tracks": ["bug", "change"],
+  "jira_status_sequence": ["To Do", "In Progress", "In Review", "Done"],
+  "jira_gates": [
+    {"status": "In Review", "requires": ["verify"]},
+    {"status": "Done", "requires": ["ship", "wrap_up"]}
+  ],
+  "rules": {
+    "plan_step": "plan",
+    "approval_step": "plan_approval",
+    "done_requires": {
+      "ship": ["verify"],
+      "wrap_up": ["ship"]
+    },
+    "late_statuses": ["in_review", "deployed", "closed"],
+    "late_requires_resolved": ["context", "reproduce", "classify", "decisions", "plan", "plan_approval"]
+  },
+  "steps": [
+    {
+      "id": "context",
+      "title": "Read the ticket and all its comments, and any notes about this component",
+      "how": "open the ticket; read every comment; read the knowledge note for the component if one exists",
+      "needs_approval": false
+    },
+    {
+      "id": "reproduce",
+      "title": "Reproduce the problem on the original input (the golden source, not a copy or screenshot)",
+      "how": "fetch the original input; record its name, size and SHA-256; record the result as counts or ids, never values",
+      "needs_approval": false
+    },
+    {
+      "id": "classify",
+      "title": "Classify the root cause and the track",
+      "how": "case.py update <T> --root-cause <cause> --track <bug|change>",
+      "needs_approval": false
+    },
+    {
+      "id": "decisions",
+      "title": "Record every decision that affects consumers or the requester",
+      "how": "case.py decide <T> <key> --question ... --choice ... --decided-by user|default|bu|owner",
+      "needs_approval": false
+    },
+    {
+      "id": "plan",
+      "title": "Write the plan: what you will change, how you will test it, how success is measured",
+      "how": "case.py plan <T> --variants ... --documents ... --repeats <n> --gates ... --approver <name>",
+      "needs_approval": false
+    },
+    {
+      "id": "plan_approval",
+      "title": "A human approves the plan and the decisions",
+      "how": "case.py plan <T> --approved-by <name>",
+      "needs_approval": true
+    },
+    {
+      "id": "implement",
+      "title": "Make the change on its own branch, with tests",
+      "how": "work on a ticket branch, never on the base branch; run the tests",
+      "needs_approval": false
+    },
+    {
+      "id": "verify",
+      "title": "Verify with evidence: same input before and after the change",
+      "how": "re-run the original input; record run ids and counts as evidence",
+      "needs_approval": false
+    },
+    {
+      "id": "ship",
+      "title": "Open the change for review and deploy it",
+      "how": "open the pull request, merge after review, deploy, check with one real request",
+      "needs_approval": true
+    },
+    {
+      "id": "wrap_up",
+      "title": "Update the handoff and knowledge notes, and tell the requester",
+      "how": "update handoff.md and the knowledge note; post the ticket update; set the final status",
+      "needs_approval": false
+    }
+  ]
+}

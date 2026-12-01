@@ -1,0 +1,6 @@
+{
+  "form_id": "invoice",
+  "required_fields": ["vendorName", "invoiceDate", "totalAmount"],
+  "canonical_name_fields": ["vendorName"],
+  "min_confidence": 0.8
+}

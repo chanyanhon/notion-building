@@ -1,0 +1,7 @@
+{
+  "skip_columns": [],
+  "noise_tolerant": true,
+  "max_high_coverage_drop": 0.02,
+  "min_overall_delta": -0.002,
+  "max_p95_increase": 0.25
+}

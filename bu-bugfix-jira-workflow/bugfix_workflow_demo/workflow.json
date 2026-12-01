@@ -1,0 +1,60 @@
+{
+  "name": "Bugfix workflow, 30 steps in 9 phases (SIMULATION: same shape as a real production workflow)",
+  "description": "The default workflow of the demo. Step ids, order, approval flags, tracks, statuses, tracker sequence and the rules below mirror the real checklist (check_parity.py compares them). The 'how' texts are generic on purpose: they name no account, bucket or profile. Copy this file, then delete or rewrite the steps that do not match your systems. workflows/generic_10_steps.json is a smaller starting point.",
+  "statuses": ["intake", "triaged", "experimenting", "pr_open", "deployed_dev", "deployed_uat", "waiting_bu_retest", "closed", "wont_fix"],
+  "root_causes": ["unknown", "config", "prompt", "postprocess", "crop_region", "model", "code", "data_gt", "infra", "not_reproducible"],
+  "tracks": ["accuracy", "contract", "defect"],
+  "jira_status_sequence": ["REQUIREMENT DONE", "In Progress", "Dev Test", "Dev Done"],
+  "jira_gates": [
+    {"status": "Dev Test", "requires": ["p4_dev", "p4_dev_test", "p5_jira"]},
+    {"status": "Dev Done", "requires": ["p7_uat_test", "p8_dev_done"]}
+  ],
+  "rules": {
+    "plan_step": "p1_plan",
+    "approval_step": "p1_approval",
+    "done_requires": {
+      "p4_dev_test": ["p4_dev"],
+      "p7_uat_test": ["p7_uat"],
+      "p8_dev_done": ["p7_uat_test"],
+      "p8_notify": ["p8_dev_done"]
+    },
+    "late_statuses": ["pr_open", "deployed_dev", "deployed_uat", "waiting_bu_retest", "closed"],
+    "late_requires_resolved": ["p0_git", "p0_context", "p0_jira", "p0_trace", "p0_config", "p0_classify", "p1_decisions", "p1_plan", "p1_approval"],
+    "contract_track": {"track": "contract", "decisions_step": "p1_decisions"},
+    "pr_step": "p3_pr_draft",
+    "added_later": ["p4_dev_test", "p6_gt_update", "p7_uat_test", "p8_dev_done", "p8_notify"],
+    "legacy_step_ids": {"p4_uat": "p7_uat", "p6_close": "p6_dataset"}
+  },
+  "steps": [
+    {"id": "p0_git", "title": "Git first: the service repository and the workspace repository are clean; the ticket has its own worktree and branch from the fetched base", "how": "git status; create a ticket worktree and branch from the fetched base (never commit on the base branch)", "needs_approval": false},
+    {"id": "p0_context", "title": "Read the project profile, the project notes and the notes for the form", "how": "read the project settings file and the knowledge notes", "needs_approval": false},
+    {"id": "p0_jira", "title": "Read the tracker ticket and all comments", "how": "tracker API or connector: get the issue with comments", "needs_approval": false},
+    {"id": "p0_trace", "title": "Read the log trace of the job", "how": "trace script: --env <env> --job <id> --ticket <T>; if the cloud session expired, ask the user to log in", "needs_approval": false},
+    {"id": "p0_document", "title": "Download the original document by job id (golden source; copies from the tracker or the requester may be cropped) and compare with any copy provided", "how": "storage CLI: list and copy the input object for the job id; record name, size, SHA-256", "needs_approval": false},
+    {"id": "p0_config", "title": "Back up and diff the deployed config (read-only)", "how": "config snapshot script: backup --env <env> --ticket <T> --label before", "needs_approval": false},
+    {"id": "p0_classify", "title": "Classify the root cause and the track (accuracy, contract or defect)", "how": "case.py update <T> --root-cause <cause> --track <track>", "needs_approval": false},
+    {"id": "p1_decisions", "title": "Record every consumer-facing or requester-facing decision (empty value, type change, stored jobs)", "how": "case.py decide <T> <key> --question ... --choice ... --decided-by user|default|bu|owner", "needs_approval": false},
+    {"id": "p1_plan", "title": "Write the plan before spending any model calls (variants, documents, repeats, gates, approver, pinned dataset version)", "how": "count the ground-truth rows and the promoted cases of the form first; case.py plan <T> --variants ... --documents ... --repeats 3 --gates ... --approver <name> --dataset-version <dataset>:<version>", "needs_approval": false},
+    {"id": "p1_approval", "title": "A human approves the plan and the decisions", "how": "case.py plan <T> --approved-by <name>", "needs_approval": true},
+    {"id": "p2_baseline", "title": "Baseline runs of the current behaviour on the frozen dataset (staged: 1 run first, 3 only if the candidate improves); tracking tags ticket and role=baseline", "how": "set the tracking environment variables (ticket, role); case.py update <T> --run <id>", "needs_approval": false},
+    {"id": "p2_candidate", "title": "Candidate runs of the changed behaviour, same dataset version; tracking tag role=candidate", "how": "same environment variables with role=candidate; case.py update <T> --run <id>", "needs_approval": false},
+    {"id": "p2_gates", "title": "Gates evaluated against the worst baseline run; every regressing document is named", "how": "case.py step <T> p2_gates done --reason '<verdict and named regressions>'", "needs_approval": false},
+    {"id": "p3_branch", "title": "Commits are on the fix branch only (code with tests, then config); nothing on the base branch", "how": "fetch, rebase only if the branch was never pushed", "needs_approval": false},
+    {"id": "p3_tests", "title": "Targeted tests, the full test suite and the linter pass", "how": "run the tests and the linter on the touched files", "needs_approval": false},
+    {"id": "p3_pr_draft", "title": "The pull request description (length-limited) is drafted and shown to the user", "how": "PR script in dry-run mode", "needs_approval": false},
+    {"id": "p3_pr_open", "title": "Push the branch and open the pull request", "how": "PR script with --confirm, after approval", "needs_approval": true},
+    {"id": "p4_dev", "title": "DEV deploy: code (build pipeline) and config (config store) are both live in DEV and the read-back diff is clean", "how": "merge the PR first; then push the config items from a clean checkout of the merged branch; back up before, read back after", "needs_approval": true},
+    {"id": "p4_dev_test", "title": "DEV test: a real job is verified on DEV with code and config both live", "how": "case.py step <T> p4_dev_test done --evidence '<job id>'", "needs_approval": false},
+    {"id": "p5_confluence", "title": "Update the form's field-name page when a schema field or an output type changed (otherwise n_a with a reason)", "how": "read the page, change only the affected rows, write it back, diff to prove only those rows changed", "needs_approval": true},
+    {"id": "p5_jira", "title": "Tracker 'Implementation update' comment drafted once the fix is developed and DEV-verified, posted after approval", "how": "use the comment template; end with 'No status transition was made'", "needs_approval": true},
+    {"id": "p5_comms", "title": "Manager email and requester message drafts saved in evidence/ (drafts only, never sent by the agent)", "how": "save markdown drafts", "needs_approval": false},
+    {"id": "p6_sync", "title": "Mirror and project config copies synced from the base branch after the merge", "how": "run the sync scripts in check mode, then write mode", "needs_approval": false},
+    {"id": "p6_knowledge", "title": "Knowledge note, docs state and handoff.md updated", "how": "edit the knowledge note and handoff.md", "needs_approval": false},
+    {"id": "p6_dataset", "title": "Regression pack and dataset feeding decided (needs confirmed ground truth; otherwise record 'not now' and why)", "how": "promote the case to the regression set, or record the decision", "needs_approval": false},
+    {"id": "p6_gt_update", "title": "Ground-truth version update decided (n_a with a reason unless the frozen ground truth is shown to be wrong)", "how": "dataset version tool: new, add-change, apply, verify, freeze", "needs_approval": true},
+    {"id": "p7_uat", "title": "UAT deploy, last and batched with other tickets: promotion check, develop-to-UAT PR, config push after the merge", "how": "run the promotion check; open the promotion PR; push config from the merged branch; case.py update <T> --status deployed_uat", "needs_approval": true},
+    {"id": "p7_uat_test", "title": "UAT test: we retest the ticket ourselves in UAT with a real job", "how": "case.py step <T> p7_uat_test done --evidence '<UAT job id>'", "needs_approval": false},
+    {"id": "p8_dev_done", "title": "Tracker status 'Dev Done' set (only after p7_uat_test; proposed, needs approval)", "how": "transition the issue after the user confirms the status", "needs_approval": true},
+    {"id": "p8_notify", "title": "Tracker comment after 'Dev Done' informing the PM (outcome, environments, what to expect)", "how": "post the comment after approval; then case.py update <T> --status closed", "needs_approval": true}
+  ]
+}

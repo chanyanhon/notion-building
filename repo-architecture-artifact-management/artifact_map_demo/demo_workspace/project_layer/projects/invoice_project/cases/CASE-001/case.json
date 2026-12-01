@@ -1,0 +1,6 @@
+{
+  "ticket": "CASE-001",
+  "status": "open",
+  "decisions": [{"key": "empty_value", "choice": "null"}],
+  "notes": "Synthetic local case. Ticket-like ids belong here, not in tracked files."
+}

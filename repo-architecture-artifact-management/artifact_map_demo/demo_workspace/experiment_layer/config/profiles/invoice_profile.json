@@ -1,0 +1,8 @@
+{
+  "profile_id": "invoice_basic",
+  "version": 3,
+  "model": "demo-model-a",
+  "temperature": 0.0,
+  "prompt_template": "extract_invoice_v2",
+  "fields": ["vendorName", "invoiceDate", "totalAmount"]
+}

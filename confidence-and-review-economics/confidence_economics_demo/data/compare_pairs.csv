@@ -1,0 +1,16 @@
+label,field,primary,validator
+both empty,remarks,,
+identical,policyNo,ZX-100,ZX-100
+date separators,claimDate,2026/01/15,2026-01-15
+full-width digits,amount,"１,２００.００","1,200.00"
+name spacing (name field),claimantName,Orla Pemberton,OrlaPemberton
+"same spacing, other field",hospitalName,Test Wing,TestWing
+case only,hospitalName,ABC Clinic,abc clinic
+separators only,policyNo,ZX-100,ZX100
+misplaced decimal,amount,"1,200.00","120,000"
+one character in a long value,diagnosisText,AAAAAABBBBBB,AAAAAABBBBBC
+short numbers,amount,10,100
+currency sign,amount,"$1,200.00","1,200.00"
+value vs empty,remarks,urgent,
+empty vs value,remarks,,urgent
+"blank box, default filled",checkbox,,N

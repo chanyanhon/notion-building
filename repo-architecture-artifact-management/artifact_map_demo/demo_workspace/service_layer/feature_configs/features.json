@@ -1,0 +1,5 @@
+{
+  "enable_confidence": true,
+  "enable_bbox": false,
+  "max_pages": 10
+}

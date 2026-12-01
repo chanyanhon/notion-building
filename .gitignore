@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Per-package working drafts, backups and audits (contain real ticket ids): local only
+_series_kit/work/
+*.tmp

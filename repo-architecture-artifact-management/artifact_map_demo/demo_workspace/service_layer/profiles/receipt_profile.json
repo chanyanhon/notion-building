@@ -1,0 +1,8 @@
+{
+  "profile_id": "receipt_basic",
+  "version": 1,
+  "model": "demo-model-b",
+  "temperature": 0.0,
+  "prompt_template": "extract_receipt_v1",
+  "fields": ["storeName", "purchaseDate", "totalAmount"]
+}

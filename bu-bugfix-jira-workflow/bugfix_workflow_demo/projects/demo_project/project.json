@@ -1,0 +1,6 @@
+{
+  "project_id": "demo_project",
+  "jira": {
+    "project_key": "TKT"
+  }
+}

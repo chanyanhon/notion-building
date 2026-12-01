@@ -1,0 +1,25 @@
+# Ignore rules for the demo (a small subset of git syntax: * matches within one
+# path segment, a leading ! re-includes, a trailing / means directory only).
+# Pattern style: ignore folder/* then re-include what must stay tracked.
+
+# Case folders: real ones are local only, the template stays tracked.
+project_layer/projects/*/cases/*
+!project_layer/projects/*/cases/_templates/
+
+# Knowledge notes: local only, README tracked.
+project_layer/projects/*/knowledge/*
+!project_layer/projects/*/knowledge/README.md
+
+# Real bug-fix profile (the .example file is tracked).
+project_layer/projects/*/bugfix_profile.json
+
+# Dataset contents: only manifest.json is tracked.
+experiment_layer/datasets/*/*
+!experiment_layer/datasets/*/manifest.json
+
+# Generated reports: local only, README tracked.
+analysis_layer/reports/*
+!analysis_layer/reports/README.md
+
+# Local scratch and value lists.
+.local/*

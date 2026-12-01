@@ -1,0 +1,33 @@
+{
+  "_readme": "Section candidate_gates mirrors gates that exist in the repository (docs/guide/metrics-and-privacy.md and the BU Bugfix agent, phase 2: against the WORST baseline run). The cost gate and the Pareto axes are DEMO CHOICES: the repository has no cost gate and no price per document. Business numbers are SIMULATION.",
+  "candidate_gates": {
+    "source": "VERIFIED list of gates (text); the numbers 2 points, -0.2 points, +25 percent and 5 percent are the written limits.",
+    "max_high_coverage_drop": 0.02,
+    "min_overall_delta": -0.002,
+    "max_p95_increase": 0.25,
+    "max_retry_rate": 0.05,
+    "accuracy_not_lower": true,
+    "high_precision_not_lower": true,
+    "escaped_high_wrong_not_higher": true,
+    "blank_false_positives_not_higher": true,
+    "regressions_within_baseline_noise": true,
+    "no_failed_documents": true,
+    "retry_rate_definition": "NOT written in the repository (per call or per document). Demo choice: retries / calls.",
+    "failed_document_definition": "NOT written in the repository. Demo choice: a document with at least one call that ended in error (truncated, or out of retries).",
+    "staged_repeats": "1 baseline + 1 candidate first, then 3 + 3",
+    "not_modelled_in_this_demo": [
+      "target recall not lost"
+    ]
+  },
+  "demo_choices": {
+    "source": "DEMO CHOICE, not a repository fact. Owners set cost limits; the repository records none.",
+    "max_cost_increase": 0.30,
+    "min_repeats": 3,
+    "accuracy_epsilon": 0.0
+  },
+  "ab_settings": {
+    "source": "DEMO CHOICE. The candidate start seed 211 is one of several seeds; with others a clean candidate shows WITHIN_NOISE on primary accuracy (the primary is unchanged, so that is pure A/A noise). Documented in the README limits.",
+    "baseline_seed_start": 101,
+    "candidate_seed_start": 211
+  }
+}

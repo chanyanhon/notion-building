@@ -1,0 +1,5 @@
+{
+  "require_noise_floor": true,
+  "min_documents": 30,
+  "max_regressed_documents": 0
+}

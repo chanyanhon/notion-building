@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.synth/
+datasets/
+runs/
+cases/
+local_sources/

@@ -1,0 +1,481 @@
+doc,layout,field,primary,validator,truth
+DOC-001,A,policyNo,POL-2023-410874,POL-2023-410874,POL-2023-410874
+DOC-001,A,claimantName,Kestra Bellweather,kestra bellweather,Kestra Bellweather
+DOC-001,A,claimDate,2026-03-02,2026-03-02,2026-03-02
+DOC-001,A,amount,"70,055.00","70,055.00","70,055.00"
+DOC-001,A,hospitalName,Riverside Clinic,Riverside Clinic,Riverside Clinic
+DOC-001,A,diagnosisText,wrist physiotherapy sprain recovery observation,wrist physiotherapy sproin recovery observation,wrist physiotherapy sprain recovery observation
+DOC-001,A,checkbox,Y,Y,Y
+DOC-001,A,remarks,,,
+DOC-002,A,policyNo,POL-2020-470210,POL-2020-470210,POL-2020-470210
+DOC-002,A,claimantName,Kestra Larkspur,Kestra Larkspur,Kestra Larkspur
+DOC-002,A,claimDate,2025-03-04,2025-03-04,2025-03-04
+DOC-002,A,amount,"48,392.00","4,839,200","48,392.00"
+DOC-002,A,hospitalName,Oak & Pine Clinic,Oak & Pine Clinic,Oak & Pine Clinic
+DOC-002,A,diagnosisText,physiotherapy lumbar chronic recovery treatment,physiotherapy lumbar chronic recovery treatment,physiotherapy lumbar chronic recovery treatment
+DOC-002,A,checkbox,N,N,N
+DOC-002,A,remarks,,,
+DOC-003,A,policyNo,POL-2024-874158,POL-2024-874158,POL-2024-874158
+DOC-003,A,claimantName,Joren Fairlight,Joren Fairlight,Joren Fairlight
+DOC-003,A,claimDate,2025-04-12,2025-04-12,2025-04-12
+DOC-003,A,amount,"36,973.00","3,697,300","36,973.00"
+DOC-003,A,hospitalName,Riverside Clinic,Riverside Clinic,Riverside Clinic
+DOC-003,A,diagnosisText,recovery left cervical,recovery left cervical,recovery left cervical
+DOC-003,A,checkbox,Y,Y,Y
+DOC-003,A,remarks,see attached,see attached,see attached
+DOC-004,A,policyNo,POL-2021-962940,POL-2021-962940,POL-2021-962940
+DOC-004,A,claimantName,Hollis Larkspur,Hollis Larkspur,Hollis Larkspur
+DOC-004,A,claimDate,2025-08-07,2025-08-07,2025-08-07
+DOC-004,A,amount,"7,926.00","7,926.00","7,926.00"
+DOC-004,A,hospitalName,Lakeview Hospital,Lakeview Hospital,Lakeview Hospital
+DOC-004,A,diagnosisText,inflammation observation treatment,inflammation observation treatment,inflammation observation treatment
+DOC-004,A,checkbox,Y,Y,Y
+DOC-004,A,remarks,,,
+DOC-005,A,policyNo,POL-2024-196900,POI-2024-196900,POL-2024-196900
+DOC-005,A,claimantName,Hollis Fairlight,Hollis Fairlight,Hollis Fairlight
+DOC-005,A,claimDate,2025-07-03,2025-07-03,2025-07-03
+DOC-005,A,amount,"77,486.00","77,486.00","77,486.00"
+DOC-005,A,hospitalName,St. Mary's Clinic,St. Mary's Clinic,St. Mary's Clinic
+DOC-005,A,diagnosisText,ankle follow-up recovery acute left,ankle follow-up recovery acute left,ankle follow-up recovery acute left
+DOC-005,A,checkbox,N,N,N
+DOC-005,A,remarks,second opinion,second opinion,second opinion
+DOC-006,A,policyNo,POL-2021-453538,ＰＯＬ－２０２１－４５３５３８,POL-2021-453538
+DOC-006,A,claimantName,Joren Ironside,Joren Ironside,Joren Ironside
+DOC-006,A,claimDate,2026-09-09,2026-09-09,2026-09-09
+DOC-006,A,amount,"20,178.00","20,178.00","20,178.00"
+DOC-006,A,hospitalName,Greenfield Clinic,Greenfield Clinic ,Greenfield Clinic
+DOC-006,A,diagnosisText,left physiotherapy chronic,left physiotherapy chronic,left physiotherapy chronic
+DOC-006,A,checkbox,N,N,N
+DOC-006,A,remarks,duplicate submission,dupllcate submission,duplicate submission
+DOC-007,A,policyNo,POL-2020-856529,POL-2020-856529,POL-2020-856529
+DOC-007,A,claimantName,Faye Bellweather,Faye Bellweather,Faye Bellweather
+DOC-007,A,claimDate,2025-04-20,2025-04-20,2025-04-20
+DOC-007,A,amount,"88,751.00","88,751.00","88,751.00"
+DOC-007,A,hospitalName,North Harbor Medical Center,North Harbor Medical Center,North Harbor Medical Center
+DOC-007,A,diagnosisText,right cervical sqrain lumbar,right cervlcal sprain lumbar,right cervical sprain lumbar
+DOC-007,A,checkbox,,,
+DOC-007,A,remarks,,,
+DOC-008,A,policyNo,ＰＯＬ－２０２２－４８８１１４,POL-2022-488114,POL-2022-488114
+DOC-008,A,claimantName,Galen Ashgrove,Galen Ashgrove,Galen Ashgrove
+DOC-008,A,claimDate,2025-05-03,2025-05-03,2025-05-03
+DOC-008,A,amount,"26,768.00","26,768.00","26,768.00"
+DOC-008,A,hospitalName,Greenfield Surgery,Greenfield Surgery,Greenfield Surgery
+DOC-008,A,diagnosisText,fracture sprain observation,fracture sprain observation,fracture sprain observation
+DOC-008,A,checkbox,,N,
+DOC-008,A,remarks,,,
+DOC-009,A,policyNo,POL-2025-539286,POL-2025-539286,POL-2025-539286
+DOC-009,A,claimantName,Iona Ashgrove,Iona Ashgrove,Iona Ashgrove
+DOC-009,A,claimDate,2026.7.3,2026.7.3,2026-07-03
+DOC-009,A,amount,"67,622.00","67,622.00","67,622.00"
+DOC-009,A,hospitalName,Cedar Point Surgery,Cedar Point Surgery,Cedar Point Surgery
+DOC-009,A,diagnosisText,wrist recovery lumbar ,wrist recovery lumbar,wrist recovery lumbar
+DOC-009,A,checkbox,Y,Y,Y
+DOC-009,A,remarks,,,
+DOC-010,A,policyNo,POL-2025-243451,POL-2025-243451,POL-2025-243451
+DOC-010,A,claimantName,Alder Eastfield,Alder Eastfield,Alder Eastfield
+DOC-010,A,claimDate,2025-10-14,2025-10-14,2025-10-14
+DOC-010,A,amount,"75,575.00","75,575.00","75,575.00"
+DOC-010,A,hospitalName,North Harbor Hospital,North Harbor Hospital,North Harbor Hospital
+DOC-010,A,diagnosisText,ankle observation review,ankle observation review,ankle observation review
+DOC-010,A,checkbox,,,
+DOC-010,A,remarks,,,
+DOC-011,A,policyNo,POL-2024-509803,ＰＯＬ－２０２４－５０９８０３,POL-2024-509803
+DOC-011,A,claimantName,Lior Dunmore,Lior Dunmore,Lior Dunmore
+DOC-011,A,claimDate,2025-01-10,2025-01-10,2025-01-10
+DOC-011,A,amount,"39,570.00","$39,570.00","39,570.00"
+DOC-011,A,hospitalName,Lakeview Hospital,Lakeview Hospital,Lakeview Hospital
+DOC-011,A,diagnosisText,lumbar cervical review follow-up treatment,lumbar cervical review follow-up treatment ,lumbar cervical review follow-up treatment
+DOC-011,A,checkbox,Y,Y,Y
+DOC-011,A,remarks,,,
+DOC-012,A,policyNo,ＰＯＬ－２０２４－２８６９８８,POI-2024-286988,POL-2024-286988
+DOC-012,A,claimantName,Corvin Greywick,Corvin Greywick,Corvin Greywick
+DOC-012,A,claimDate,2075-06-12,2025-06-12,2025-06-12
+DOC-012,A,amount,"25,734.00",２５，７３４．００,"25,734.00"
+DOC-012,A,hospitalName,Lakeview Medical Center,Lakeview Medical Center ,Lakeview Medical Center
+DOC-012,A,diagnosisText,follow-up observation treatment,follow-up observation treatment,follow-up observation treatment
+DOC-012,A,checkbox,,,
+DOC-012,A,remarks,,,
+DOC-013,B,policyNo,ＰＯＬ－２０２０－２１３６９３,POL-2020-213693,POL-2020-213693
+DOC-013,B,claimantName,Joren Eastfield,Joren Eastfield,Joren Eastfield
+DOC-013,B,claimDate,2026-11-12,2026.11.12,2026-11-12
+DOC-013,B,amount,"36,292.00","36,292.00","36,292.00"
+DOC-013,B,hospitalName,Oak & Pine Eurgery,Oak & Pine Surgery,Oak & Pine Surgery
+DOC-013,B,diagnosisText,ankle sprain lumbar follow-up,ankle sprain lumbar follow-up,ankle sprain lumbar follow-up
+DOC-013,B,checkbox,,,
+DOC-013,B,remarks,,,
+DOC-014,B,policyNo,ＰＯＬ－２０２６－３４９１８６,POL-2026-349186,POL-2026-349186
+DOC-014,B,claimantName,Lior Ashgrove,Lior Ashgrove,Lior Ashgrove
+DOC-014,B,claimDate,2026-02-19,2026-02-19,2026-02-19
+DOC-014,B,amount,"86,241.00","86,241.00","86,241.00"
+DOC-014,B,hospitalName,Cedar Point Clinic,Cedar Point Clin.,Cedar Point Clinic
+DOC-014,B,diagnosisText,ankle fracture strain,ankle fracture strain ,ankle fracture strain
+DOC-014,B,checkbox,Y,Y,Y
+DOC-014,B,remarks,,,
+DOC-015,B,policyNo,POL-2024-513695,POL-2024-513695,POL-2024-513695
+DOC-015,B,claimantName,Emrys Bellweatner,Emrys Bellweather,Emrys Bellweather
+DOC-015,B,claimDate,2026-08-20,2026-08-20,2026-08-20
+DOC-015,B,amount,"8,753.00","875,300","8,753.00"
+DOC-015,B,hospitalName,North Harbor Surgery,North Hanbor Surgery,North Harbor Surgery
+DOC-015,B,diagnosisText,sprain wrist ankle,sprain wrist ankle,sprain wrist ankle
+DOC-015,B,checkbox,,,
+DOC-015,B,remarks,,,
+DOC-016,B,policyNo,POL-2020-375610,POL-2020-375610,POL-2020-375610
+DOC-016,B,claimantName,Faye Eastfield,Faye Eastfield,Faye Eastfield
+DOC-016,B,claimDate,2026-12-25,2026-17-25,2026-12-25
+DOC-016,B,amount,"64,775.00","64,775.00","64,775.00"
+DOC-016,B,hospitalName,Riverside Clinic,Riverside Clinic ,Riverside Clinic
+DOC-016,B,diagnosisText,observation right treatment lumbar left,observation right treatment lumbar,observation right treatment lumbar left
+DOC-016,B,checkbox,Y,N,Y
+DOC-016,B,remarks,second opinion,second opinion,second opinion
+DOC-017,B,policyNo,POL-2021-372186,POL-2021-372186,POL-2021-372186
+DOC-017,B,claimantName,Kestra Ironside,Kestra Ironside,Kestra Ironside
+DOC-017,B,claimDate,2026-01-27,2026-01-27,2026-01-27
+DOC-017,B,amount,"78,861.00","78,861.00","78,861.00"
+DOC-017,B,hospitalName,North Harbor Hospital,North Harbor Hosp.,North Harbor Hospital
+DOC-017,B,diagnosisText,strain inflammation recovery physiotherapy,strain inflammation recovery physiotherapy,strain inflammation recovery physiotherapy
+DOC-017,B,checkbox,,,
+DOC-017,B,remarks,second oqinion,second opinion ,second opinion
+DOC-018,B,policyNo,POL-2025-907454,POL-2025-907454,POL-2025-907454
+DOC-018,B,claimantName,Galen Ashgrove,galen ashgrove,Galen Ashgrove
+DOC-018,B,claimDate,2025.1.5,2025-01-05,2025-01-05
+DOC-018,B,amount,"82,720.00","82,720.00","82,720.00"
+DOC-018,B,hospitalName,St. Mary's Hospital,St. Mary's Hospital,St. Mary's Hospital
+DOC-018,B,diagnosisText,fracture chronic follow-up inflammation right,fracture chronic follow-up inflommation right,fracture chronic follow-up inflammation right
+DOC-018,B,checkbox,Y,Y,Y
+DOC-018,B,remarks,,,
+DOC-019,B,policyNo,POL-2071-493944,POL-2021-493944,POL-2021-493944
+DOC-019,B,claimantName,Kestra Hartwell,Kestra Hartwell,Kestra Hartwell
+DOC-019,B,claimDate,2025-01-25,2025-01-25,2025-01-25
+DOC-019,B,amount,"36,889.00","3,688,900","36,889.00"
+DOC-019,B,hospitalName,Lakeview Clinic,Lakeview Clinic,Lakeview Clinic
+DOC-019,B,diagnosisText,review lumbar treatment,review lumbar treatment,review lumbar treatment
+DOC-019,B,checkbox,N,n,N
+DOC-019,B,remarks,,,
+DOC-020,C,policyNo,POL-2025-930376,ＰＯＬ－２０２５－９３０３７６,POL-2025-930376
+DOC-020,C,claimantName,faye fairlight,Faye Fairlight,Faye Fairlight
+DOC-020,C,claimDate,2026年1月16日,2026-01-16,2026-01-16
+DOC-020,C,amount,"79,982.00","79,932.00","79,982.00"
+DOC-020,C,hospitalName,Lakeview Surgery,Lakeview Surg.,Lakeview Surgery
+DOC-020,C,diagnosisText,inflammation lumbar acute,inflammation lumbar acute,inflammation lumbar acute
+DOC-020,C,checkbox,N,N,N
+DOC-020,C,remarks,,,
+DOC-021,A,policyNo,POL-2026-514669,ＰＯＬ－２０２６－５１４６６９,POL-2026-514669
+DOC-021,A,claimantName,Joren Dunmore,Joren Dunmore,Joren Dunmore
+DOC-021,A,claimDate,2025-03-03,2025-03-03,2025-03-03
+DOC-021,A,amount,"54,926.00","54,926.00","54,926.00"
+DOC-021,A,hospitalName,Lakeview Medical Center,Lakeview Medical Center,Lakeview Medical Center
+DOC-021,A,diagnosisText,left physiotherapy acute treatment sprain,left physiotherapy acute treafment sprain,left physiotherapy acute treatment sprain
+DOC-021,A,checkbox,Y,Y ,Y
+DOC-021,A,remarks,Note: second opinion,second opinion,second opinion
+DOC-022,A,policyNo,POL-2026-239455,POL-2026-239455,POL-2026-239455
+DOC-022,A,claimantName,Joren Ironside,Joren Ironside,Joren Ironside
+DOC-022,A,claimDate,2026-01-10,2026-01-10,2026-01-10
+DOC-022,A,amount,"51,608.00","51,608.00","51,608.00"
+DOC-022,A,hospitalName,Bayside Hospital ,Bayside Hospital,Bayside Hospital
+DOC-022,A,diagnosisText,wrist ankle sprain strain,wrist ankle sprain strain,wrist ankle sprain strain
+DOC-022,A,checkbox,N,N,N
+DOC-022,A,remarks,second opinion,second opinion,second opinion
+DOC-023,A,policyNo,POL-2023-212699,POL-2023-212699,POL-2023-212699
+DOC-023,A,claimantName,Kestra Kingsley,Kestra Kingsley,Kestra Kingsley
+DOC-023,A,claimDate,2025-03-09,2025-03-09,2025-03-09
+DOC-023,A,amount,"57,126.00","57,126.00","57,126.00"
+DOC-023,A,hospitalName,Cedar Point Surgery,Cedar Point Surgery,Cedar Point Surgery
+DOC-023,A,diagnosisText,sprain inflammation right recovery,spnain inflammation right recovery,sprain inflammation right recovery
+DOC-023,A,checkbox,,,
+DOC-023,A,remarks,,,
+DOC-024,A,policyNo,POL-2024-557288,POL-2024-557288,POL-2024-557288
+DOC-024,A,claimantName,Delphi Grcywick,Delphi Greywick,Delphi Greywick
+DOC-024,A,claimDate,2026-11-24,2026-11-24,2026-11-24
+DOC-024,A,amount,"66,350.00","66,350.00","66,350.00"
+DOC-024,A,hospitalName,Greenfield Hospital,Greenfield Hospital,Greenfield Hospital
+DOC-024,A,diagnosisText,recovery right ankle treatment,recovery right ankle treatment,recovery right ankle treatment
+DOC-024,A,checkbox,Y,N,Y
+DOC-024,A,remarks,duplicate submission,duplicate submission ,duplicate submission
+DOC-025,A,policyNo,POL-2022-837628,POL-2022-837628,POL-2022-837628
+DOC-025,A,claimantName,corvin hartwell,Corvin Hartwell,Corvin Hartwell
+DOC-025,A,claimDate,2026-01-09,2026-01-09,2026-01-09
+DOC-025,A,amount,"8,293.00","8,293.00","8,293.00"
+DOC-025,A,hospitalName,Riverside Surgery,Niverside Surgery,Riverside Surgery
+DOC-025,A,diagnosisText,physiotherapy cervical inflammation sprain wrist,physiotherapy cervical inflammation sprain wrist,physiotherapy cervical inflammation sprain wrist
+DOC-025,A,checkbox,N,N,N
+DOC-025,A,remarks,see attached,see attached,see attached
+DOC-026,A,policyNo,POL-2622-772476,POL-2622-772476,POL-2022-772476
+DOC-026,A,claimantName,Fave Kingsley,Fayc Kingsley,Faye Kingsley
+DOC-026,A,claimDate,2025-09-07,2025-09-07,2025-09-07
+DOC-026,A,amount,"34,353.00","34,353.00","34,353.00"
+DOC-026,A,hospitalName,Lakeview Hospital,Lakeview Hospital,Lakeview Hospital
+DOC-026,A,diagnosisText,review follow-up ankle inflammation lumbar,review follow-up ankle inflammation lumbar,review follow-up ankle inflammation lumbar
+DOC-026,A,checkbox,Y,Y,Y
+DOC-026,A,remarks,,,
+DOC-027,A,policyNo,POL-2025-816576,POL-2025-816576,POL-2025-816576
+DOC-027,A,claimantName,Corvin Dunmore,Corvin Dunmore,Corvin Dunmore
+DOC-027,A,claimDate,2025-06-04,2025-06-04,2025-06-04
+DOC-027,A,amount,"88,786.00","88,786.00","88,786.00"
+DOC-027,A,hospitalName,Lakeview Clinic,Lakeview Clinic,Lakeview Clinic
+DOC-027,A,diagnosisText,fracture lumbar follow-up treatment,fracture lumbar follow-up treatment,fracture lumbar follow-up treatment
+DOC-027,A,checkbox,N,N ,N
+DOC-027,A,remarks,second opinion,second opinion,second opinion
+DOC-028,A,policyNo,POL-2021-980869,POL-2021-980869,POL-2021-980869
+DOC-028,A,claimantName,Hollis Fairlight,Hollis Fairlight,Hollis Fairlight
+DOC-028,A,claimDate,2025-02-09,2025-02-09,2025-02-09
+DOC-028,A,amount,"4,002.00",4002.00,"4,002.00"
+DOC-028,A,hospitalName,Oak & Pine Hospital ,Oak & Pine Hospital,Oak & Pine Hospital
+DOC-028,A,diagnosisText,right recovery follow-up fracture left,right recovery follow-up fracture left,right recovery follow-up fracture left
+DOC-028,A,checkbox,,,
+DOC-028,A,remarks,,,
+DOC-029,A,policyNo,POL-2025-323558,ＰＯＬ－２０２５－３２３５５８,POL-2025-323558
+DOC-029,A,claimantName,Emrys Eastfield,Emrys Eastfield,Emrys Eastfield
+DOC-029,A,claimDate,2026-09-19,2026-09-19,2026-09-19
+DOC-029,A,amount,"33,314.00","33,314.00","33,314.00"
+DOC-029,A,hospitalName,Bayside Clinic,Bayside Clinic,Bayside Clinic
+DOC-029,A,diagnosisText,cervical chronic strain,cervical chronic strain,cervical chronic strain
+DOC-029,A,checkbox,,,
+DOC-029,A,remarks,,,
+DOC-030,A,policyNo,POL-2026-765572,POL-2026-765572,POL-2020-765572
+DOC-030,A,claimantName,Brisa Ironside,Brisa Ironside,Brisa Ironside
+DOC-030,A,claimDate,2025-04-07,2025-04-07,2025-04-07
+DOC-030,A,amount,"50,590.00","50,590.00","50,590.00"
+DOC-030,A,hospitalName,Greenfield Clinic,Greenfield Clinic ,Greenfield Clinic
+DOC-030,A,diagnosisText,chronic physiotherapy left lumbar,chronic physiotherapy left lumbar,chronic physiotherapy left lumbar
+DOC-030,A,checkbox,N,No,N
+DOC-030,A,remarks,,,
+DOC-031,A,policyNo,POL-7022-707584,POL-2022-707584,POL-2022-707584
+DOC-031,A,claimantName,Delphi Ashgrove,Delphi Ashgrove,Delphi Ashgrove
+DOC-031,A,claimDate,2025-06-27,2025-06-27,2025-06-27
+DOC-031,A,amount,"7,029.00","7,029.00","7,029.00"
+DOC-031,A,hospitalName,Riverside Surgery,Riverside Surgery,Riverside Surgery
+DOC-031,A,diagnosisText,frocture acute strain,fracture acute strain,fracture acute strain
+DOC-031,A,checkbox,N,N,N
+DOC-031,A,remarks,,,
+DOC-032,A,policyNo,POL-2024-769871,POL-2024-769871,POL-2024-769871
+DOC-032,A,claimantName,Joren Larkspur,Joren Larkspur,Joren Larkspur
+DOC-032,A,claimDate,2025-01-17,2025-01-17,2025-01-17
+DOC-032,A,amount,"3,430.00","3,430.00","3,430.00"
+DOC-032,A,hospitalName,St. Mary's Medical Center,St. Mary's Medical Center,St. Mary's Medical Center
+DOC-032,A,diagnosisText,observation review rignt,observation right,observation review right
+DOC-032,A,checkbox,,N,
+DOC-032,A,remarks,,,
+DOC-033,B,policyNo,POL-2025-184653,POL-2025-784653,POL-2025-784653
+DOC-033,B,claimantName,Brisa Larkspur,BrisaLarkspur,Brisa Larkspur
+DOC-033,B,claimDate,2025-08-07,2025-08-01,2025-08-01
+DOC-033,B,amount,"7,223.00",7223.00,"7,223.00"
+DOC-033,B,hospitalName,Greenfield Clinic,greenfield clinic,Greenfield Clinic
+DOC-033,B,diagnosisText,sprain right inflammation observation,sprain right inflammation observation,sprain right inflammation observation
+DOC-033,B,checkbox,,,
+DOC-033,B,remarks,,,
+DOC-034,B,policyNo,POL-2025-806214,POL-2025-806214,POL-2025-806214
+DOC-034,B,claimantName,Iona Dunmore,Iona Dunmore,Iona Dunmore
+DOC-034,B,claimDate,2025-12-16,2025.12.16,2025-12-16
+DOC-034,B,amount,"40,687.00","40,687.00","40,687.00"
+DOC-034,B,hospitalName,Riverside Surgery,Riverside Surgery,Riverside Surgery
+DOC-034,B,diagnosisText,recovery lumbar ankle treatment,recovery lumbar ankle treatment,recovery lumbar ankle treatment
+DOC-034,B,checkbox,N,N,N
+DOC-034,B,remarks,,,
+DOC-035,B,policyNo,pol-2021-391616,POL-2021-391616,POL-2021-391616
+DOC-035,B,claimantName,Joren Ironside,Joren Ironside,Joren Ironside
+DOC-035,B,claimDate,2025-08-03,03 Aug 2025,2025-08-03
+DOC-035,B,amount,"4,816.00","4,816.00","4,816.00"
+DOC-035,B,hospitalName,Oak & Pine Clinic,Oak and Pine Clinic,Oak & Pine Clinic
+DOC-035,B,diagnosisText,recovery left review,recovery left review,recovery left review
+DOC-035,B,checkbox,N,N ,N
+DOC-035,B,remarks,,,
+DOC-036,B,policyNo,POL-2071-238665,POL-2021-238665,POL-2021-238665
+DOC-036,B,claimantName,J. Cobblestone,Joren Cobblestone,Joren Cobblestone
+DOC-036,B,claimDate,2025-03-21,2025-03-21,2025-03-21
+DOC-036,B,amount,"25,772.00","25,772.00","25,772.00"
+DOC-036,B,hospitalName,North Harbor Hospital,North Harbor Hospital,North Harbor Hospital
+DOC-036,B,diagnosisText,recovery wrist ankle chronic,recovery wrist ankle chrohic,recovery wrist ankle chronic
+DOC-036,B,checkbox,N,Y,N
+DOC-036,B,remarks,,,
+DOC-037,B,policyNo,POL-2024-469640,POL-2024-469640,POL-2024-469640
+DOC-037,B,claimantName,Lior Eastfield,Lior Eastfield,Lior Eastfield
+DOC-037,B,claimDate,2026-07-09,2026年7月9日,2026-07-09
+DOC-037,B,amount,"19,816.00","19,816.00","19,816.00"
+DOC-037,B,hospitalName,Bayside Surqery,Bayside Surgery,Bayside Surgery
+DOC-037,B,diagnosisText,right wrist review,right wrist review,right wrist review
+DOC-037,B,checkbox,,,
+DOC-037,B,remarks,,,
+DOC-038,B,policyNo,POL-2021-961582,ＰＯＬ－２０２１－９６１５８２,POL-2021-961582
+DOC-038,B,claimantName,Kestra Bellweather,Kestra Bellweather,Kestra Bellweather
+DOC-038,B,claimDate,2026-03-23,2026-03-23,2026-03-23
+DOC-038,B,amount,"8,552.00",8552.00,"8,552.00"
+DOC-038,B,hospitalName,Oak & Pine Surgery,Oak & Pine Surgery ,Oak & Pine Surgery
+DOC-038,B,diagnosisText,sprain lumbar acute strain wrist,sprain lumbar aeute strain wrist,sprain lumbar acute strain wrist
+DOC-038,B,checkbox,N,Y,N
+DOC-038,B,remarks,,,
+DOC-039,B,policyNo,ＰＯＬ－２０２０－８９５５４５,POL-2020-895545,POL-2020-895545
+DOC-039,B,claimantName,Galen Ironside,Galen Lronside,Galen Ironside
+DOC-039,B,claimDate,2025-12-28,2025-12-28,2025-12-28
+DOC-039,B,amount,"75,049.00","75,049.00","75,049.00"
+DOC-039,B,hospitalName,Cedar Point Clinic ,cedar point clinic,Cedar Point Clinic
+DOC-039,B,diagnosisText,follow-up observation ankle,follow-up observation ankle,follow-up observation ankle
+DOC-039,B,checkbox,,N,
+DOC-039,B,remarks,second opinion,second opinion,second opinion
+DOC-040,C,policyNo,POL-2024-269225,POL-2024-269225,POL-2024-269225
+DOC-040,C,claimantName,Iona Dunmore,IonaDunmore,Iona Dunmore
+DOC-040,C,claimDate,2026-01-23,2026-01-23,2026-01-23
+DOC-040,C,amount,"84,575.00","84,575.00","84,575.00"
+DOC-040,C,hospitalName,St. Mary's Clinic,st. mary's clinic,St. Mary's Clinic
+DOC-040,C,diagnosisText,review sprain fracture,review sprain fracture,review sprain fracture
+DOC-040,C,checkbox,,,
+DOC-040,C,remarks,see attached,see attached ,see attached
+DOC-041,A,policyNo,POL-2022-859758,POL-2022-859758,POL-2022-859758
+DOC-041,A,claimantName,Joren Ironside,J. Ironside,Joren Ironside
+DOC-041,A,claimDate,2025-04-28,2025-04-28,2025-04-28
+DOC-041,A,amount,"18,268.00","18,268.00","18,268.00"
+DOC-041,A,hospitalName,St. Mary's Medical Center,St. Marys Medical Center,St. Mary's Medical Center
+DOC-041,A,diagnosisText,recovery acute sprain ccrvical physiotherapy,recovery acute sprain ccrvical physiotherapy,recovery acute sprain cervical physiotherapy
+DOC-041,A,checkbox,N,N,N
+DOC-041,A,remarks,second opinion,second opinion,second opinion
+DOC-042,A,policyNo,POL-2020-642537,POL_2020_642537,POL-2020-642537
+DOC-042,A,claimantName,Alder Ironside,Alder Ironside,Alder Ironside
+DOC-042,A,claimDate,2026-04-26,2026-04-26,2026-04-26
+DOC-042,A,amount,"34,677.00","34,677.00","34,677.00"
+DOC-042,A,hospitalName,Cedar Point Surgery,Cedar Point Surgery,Cedar Point Surgery
+DOC-042,A,diagnosisText,fracture treatment acute cervical right,fracture treatment acute cervical right,fracture treatment acute cervical right
+DOC-042,A,checkbox,N,N,N
+DOC-042,A,remarks,duplicatc submission,Duplicate submission,duplicate submission
+DOC-043,A,policyNo,POL-2026-649089,POL-2026-549089,POL-2026-649089
+DOC-043,A,claimantName,Galen Cobblestone,Galen Cobblestone,Galen Cobblestone
+DOC-043,A,claimDate,2025-05-21,2025-05-21,2025-05-21
+DOC-043,A,amount,"76,812.00","76,812.00","76,812.00"
+DOC-043,A,hospitalName,Bayside Hospital,Bayside Hospital,Bayside Hospital
+DOC-043,A,diagnosisText,strain wrist lumbar,strain wrist lumbar,strain wrist lumbar
+DOC-043,A,checkbox,Y,Y,Y
+DOC-043,A,remarks,,,
+DOC-044,A,policyNo,POL-2026-824302,POL-2026-824302,POL-2026-824302
+DOC-044,A,claimantName,Galen Kingsley,Galen Kingsley,Galen Kingsley
+DOC-044,A,claimDate,2026-01-14,2026年1月14日,2026-01-14
+DOC-044,A,amount,"35,714.00","35,714.00","35,714.00"
+DOC-044,A,hospitalName,Greenfield Medical Center,Greenfield Medicol Center,Greenfield Medical Center
+DOC-044,A,diagnosisText,treatment left strain right inflammation,treatment left strain right inflammation,treatment left strain right inflammation
+DOC-044,A,checkbox,Y,Y,Y
+DOC-044,A,remarks,,,
+DOC-045,A,policyNo,POL-2020-140708,POL2020140708,POL-2020-140708
+DOC-045,A,claimantName,Delphi Hartwell,Delphi Hartwell,Delphi Hartwell
+DOC-045,A,claimDate,2026-10-15,2026-10-15,2026-10-15
+DOC-045,A,amount,"84,263.00","84,263.00","84,263.00"
+DOC-045,A,hospitalName,North Harbor Medical Center,North Harbor Medical Center,North Harbor Medical Center
+DOC-045,A,diagnosisText,ankle acute follow-vp cervical,ankle acute follow-vp cervical,ankle acute follow-up cervical
+DOC-045,A,checkbox,,,
+DOC-045,A,remarks,,,
+DOC-046,A,policyNo,POL-2026-396610,POL-2026-396610,POL-2026-396610
+DOC-046,A,claimantName,Brisa Larkspur,Brisa Larkspur,Brisa Larkspur
+DOC-046,A,claimDate,2026-01-19,2026-01-19,2026-01-19
+DOC-046,A,amount,"42,474.00","42,474.00","42,474.00"
+DOC-046,A,hospitalName,Cedar Point Clinic,Cedar Point Clinic,Cedar Point Clinic
+DOC-046,A,diagnosisText,treatment observation recovery stnain,treatment observation recovery strain,treatment observation recovery strain
+DOC-046,A,checkbox,,,
+DOC-046,A,remarks,,,
+DOC-047,A,policyNo,POL-2021-980502,POL_2021_980502,POL-2021-980502
+DOC-047,A,claimantName,Galen Juniper,galen juniper,Galen Juniper
+DOC-047,A,claimDate,2025-05-11,2025-05-11,2025-05-11
+DOC-047,A,amount,"5,757.00","5,757.00","5,757.00"
+DOC-047,A,hospitalName,Oak & Pine Clinic,Oak & Pine Clinic ,Oak & Pine Clinic
+DOC-047,A,diagnosisText,chronic right lumbar sprain review,chronic rlght lumbar sprain review,chronic right lumbar sprain review
+DOC-047,A,checkbox,,,
+DOC-047,A,remarks,,,
+DOC-048,A,policyNo,POL-2024-640976,POL-2024-640976,POL-2024-640976
+DOC-048,A,claimantName,Iona Greywick,Iona Greywick,Iona Greywick
+DOC-048,A,claimDate,2025-08-23,2025-08-23,2025-08-23
+DOC-048,A,amount,"87,578.00","87,578.00","87,578.00"
+DOC-048,A,hospitalName,Greenfield Medical Center,Greenfield Medical Center,Greenfield Medical Center
+DOC-048,A,diagnosisText,wrist left cervical lumbar review,wrist left cervical lumbar review ,wrist left cervical lumbar review
+DOC-048,A,checkbox,,,
+DOC-048,A,remarks,duplicate submission,duplicate submission,duplicate submission
+DOC-049,A,policyNo,POL-2023-756431,POL-2023-756431,POL-2023-756431
+DOC-049,A,claimantName,Hollis Kingsley,Hollis Kingsley,Hollis Kingsley
+DOC-049,A,claimDate,2025年12月20日,2025-12-20,2025-12-20
+DOC-049,A,amount,"83,879.00","83,879.00","83,879.00"
+DOC-049,A,hospitalName,Riverside Clinic,Riverside Clinic,Riverside Clinic
+DOC-049,A,diagnosisText,fracture acute treatment chronic ,fracture acute treatment chronic,fracture acute treatment chronic
+DOC-049,A,checkbox,,,
+DOC-049,A,remarks,,,
+DOC-050,A,policyNo,POL-2026-130989,POL-2026-130989,POL-2026-130989
+DOC-050,A,claimantName,Faye Fairlight,Faye Fairlight,Faye Fairlight
+DOC-050,A,claimDate,2026年6月25日,2026-06-25,2026-06-25
+DOC-050,A,amount,"8,658.00","8,658.00","8,658.00"
+DOC-050,A,hospitalName,Greenfield Medical Center,Greenfield Medical Center,Greenfield Medical Center
+DOC-050,A,diagnosisText,physiotherapy observation recovery left lumbar,physiotherapy observation recovery left lumbar,physiotherapy observation recovery left lumbar
+DOC-050,A,checkbox,,,
+DOC-050,A,remarks,,,
+DOC-051,A,policyNo,POL-2026-740973,ＰＯＬ－２０２６－７４０９７３,POL-2026-740973
+DOC-051,A,claimantName,Alder Fairlight,Alder Fairlight,Alder Fairlight
+DOC-051,A,claimDate,2026-02-14,2026-02-14,2026-02-14
+DOC-051,A,amount,"82,988.00",８２，９８８．００,"82,988.00"
+DOC-051,A,hospitalName,Bayside Medical Center,Bayside Medical Center ,Bayside Medical Center
+DOC-051,A,diagnosisText,right treatment recovery strain follow-up,right treatment recovery strain follow-up,right treatment recovery strain follow-up
+DOC-051,A,checkbox,,N,
+DOC-051,A,remarks,,n/a,
+DOC-052,A,policyNo,POL-2025-295229,POL-2025-295229,POL-2025-295229
+DOC-052,A,claimantName,Iona Ironside,Iona Ironside,Iona Ironside
+DOC-052,A,claimDate,2025-08-27,2025-08-27,2025-08-27
+DOC-052,A,amount,５５，１７６．００,55176.00,"55,176.00"
+DOC-052,A,hospitalName,Riverside Surgery,Riverside Surgery,Riverside Surgery
+DOC-052,A,diagnosisText,cervical observation strain,cervical observation strain,cervical observation strain
+DOC-052,A,checkbox,Y,Y,Y
+DOC-052,A,remarks,,,
+DOC-053,B,policyNo,POL-2026-776099,POL-2026-776099,POL-2026-776099
+DOC-053,B,claimantName,Kestra Dunmore,Kestra Dunmore,Kestra Dunmore
+DOC-053,B,claimDate,2026-02-07,2026-02-07,2026-02-07
+DOC-053,B,amount,"46,287.00",46287.00,"46,287.00"
+DOC-053,B,hospitalName,Greenfield Surgery,Greenfield Surgery,Greenfield Surgery
+DOC-053,B,diagnosisText,left recovery sprain ankle,left recovery sprain ankle,left recovery sprain ankle
+DOC-053,B,checkbox,Y,Y ,Y
+DOC-053,B,remarks,,,
+DOC-054,B,policyNo,POL-2025-750452,POL-2025-750452,POL-2025-750452
+DOC-054,B,claimantName,Joren Ironside,Joren Ironside,Joren Ironside
+DOC-054,B,claimDate,2026-01-06,2026-01-06,2026-01-06
+DOC-054,B,amount,"34,686.00","$34,686.00","34,686.00"
+DOC-054,B,hospitalName,Lakeview Medical Center,Lakeview Medical Center,Lakeview Medical Center
+DOC-054,B,diagnosisText,review acute observation,review acute observation ,review acute observation
+DOC-054,B,checkbox,N,y,Y
+DOC-054,B,remarks,,,
+DOC-055,B,policyNo,POL-2025-585655,POL-2025-585655,POL-2025-585655
+DOC-055,B,claimantName,IonaKingsley,Iona Kingsley,Iona Kingsley
+DOC-055,B,claimDate,2026.12.6,2026-12-06,2026-12-06
+DOC-055,B,amount,５３，７１９．００,"53,719.00","53,719.00"
+DOC-055,B,hospitalName,St. Mary's Clinic,St. Mary's Clinic,St. Mary's Clinic
+DOC-055,B,diagnosisText,physiotherapy fracture review treatment,physiotherapy fracture review treatment,physiotherapy fracture review treatment
+DOC-055,B,checkbox,Y,Y,Y
+DOC-055,B,remarks,,,
+DOC-056,B,policyNo,POL-2026-935934,POL-2026-935934,POL-2026-935934
+DOC-056,B,claimantName,Faye Hartwell,Faye Hartwell,Faye Hartwell
+DOC-056,B,claimDate,2025-12-04,2025-12-04,2025-12-04
+DOC-056,B,amount,"14,821.00","14,821.00","14,821.00"
+DOC-056,B,hospitalName,North Harbor Clinic,North Harbor Clinic,North Harbor Clinic
+DOC-056,B,diagnosisText,wrist chronic physiotherapy lumbar,wrist chronic physiotherapy lumbar,wrist chronic physiotherapy lumbar
+DOC-056,B,checkbox,N,N,N
+DOC-056,B,remarks,,,
+DOC-057,B,policyNo,POL-2021-603729,POL-2021-603729,POL-2021-603729
+DOC-057,B,claimantName,Iona Ashgrove,Iona Ashgrove,Iona Ashgrove
+DOC-057,B,claimDate,2025-07-24,2025-07-24,2025-07-24
+DOC-057,B,amount,"72,451.00","72,451.00","72,451.00"
+DOC-057,B,hospitalName,Oak & Pine Surgery,oak & pine surgery,Oak & Pine Surgery
+DOC-057,B,diagnosisText,chronic observotion right,chronic observation right,chronic observation right
+DOC-057,B,checkbox,Y,Y,Y
+DOC-057,B,remarks,,,
+DOC-058,B,policyNo,POL-2023-368723,POL-2023-368723,POL-2023-368723
+DOC-058,B,claimantName,Joren Fairlight,Joren Fairlight,Joren Fairlight
+DOC-058,B,claimDate,2026-07-22,2026-07-22,2026-07-22
+DOC-058,B,amount,"69,113.00","69,113.00","69,113.00"
+DOC-058,B,hospitalName,Oak & Pine Hospital,Oak & Pine Hospital,Oak & Pine Hospital
+DOC-058,B,diagnosisText,treatment recovery ankle strain follow-up,treatment recovery ankle strain follow-up ,treatment recovery ankle strain follow-up
+DOC-058,B,checkbox,N,n,N
+DOC-058,B,remarks,n/a,,
+DOC-059,B,policyNo,POL-2025-712380,POL-2025-712380,POL-2025-712380
+DOC-059,B,claimantName,Lior Bellweather,Lior Bellweather,Lior Bellweather
+DOC-059,B,claimDate,2025-09-02,2025-09-07,2025-09-02
+DOC-059,B,amount,２６，３７７．００,"26,377.00","26,377.00"
+DOC-059,B,hospitalName,Riverside Hospital,Riverside Hospital,Riverside Hospital
+DOC-059,B,diagnosisText,chronic lumbar left,chronic lumbar left,chronic lumbar left
+DOC-059,B,checkbox,Y,Y ,Y
+DOC-059,B,remarks,,,
+DOC-060,C,policyNo,POL-2024-855512,POL-2024-855512,POL-2024-855512
+DOC-060,C,claimantName,Hollis Ironside,Hollis Ironside,Hollis Ironside
+DOC-060,C,claimDate,2026-03-07,2026-03-07,2026-03-07
+DOC-060,C,amount,"13,496.00","13,496.00","13,496.00"
+DOC-060,C,hospitalName,North Harbor Surgery,North Harbor Surgery,North Harbor Surgery
+DOC-060,C,diagnosisText,ankle fracture observation left lumbar,ankle fracture observation left lumbar,ankle fracture observation left lumbar
+DOC-060,C,checkbox,Y,N,Y
+DOC-060,C,remarks,,,

@@ -1,0 +1,5 @@
+# Local list of synthetic document values. The privacy check fails if any of
+# these appear in a tracked file. This file itself is ignored (.local/*).
+Zephyr Holdings Ltd
+Quillon Marsh Trading
+Brindle and Oak Supplies
